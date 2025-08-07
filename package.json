@@ -1,0 +1,43 @@
+{
+  "name": "retro-planet-tracker",
+  "version": "1.0.0",
+  "description": "Full-stack retrograde planet tracking application with NASA JPL Horizons API integration",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm start",
+    "dev": "concurrently \"npm run backend:dev\" \"npm run frontend:dev\"",
+    "backend:dev": "cd backend && npm run dev",
+    "frontend:dev": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "docker:dev": "docker-compose -f docker-compose.dev.yml up --build",
+    "docker:prod": "docker-compose up --build",
+    "docker:down": "docker-compose down",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "test": "echo \"Run backend and frontend tests separately\""
+  },
+  "keywords": [
+    "astrology",
+    "retrograde",
+    "planets",
+    "nasa",
+    "jpl",
+    "horizons",
+    "api",
+    "react",
+    "express",
+    "nodejs",
+    "astronomy",
+    "tracking"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}
